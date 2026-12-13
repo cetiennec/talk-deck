@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect width="800" height="500" fill="#eceee8"/>
+  <circle cx="610" cy="140" r="58" fill="#ffd21e"/>
+  <path d="M0,420 L170,250 L300,360 L470,180 L800,470 L800,500 L0,500 z" fill="#16181b" opacity=".85"/>
+  <path d="M0,470 L220,330 L380,430 L560,300 L800,500 L0,500 z" fill="#e07a00" opacity=".9"/>
+  <text x="40" y="70" font-size="34" font-weight="700" fill="#16181b">media/example.svg</text>
+  <text x="40" y="110" font-size="22" fill="#5d636a">Replace with your own image or video</text>
+</svg>

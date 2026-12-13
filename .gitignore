@@ -1,0 +1,5 @@
+.edit-backups/
+proofread.json
+__pycache__/
+.DS_Store
+*.tmp

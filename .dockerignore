@@ -1,0 +1,9 @@
+.edit-backups
+*.tmp
+.DS_Store
+push.sh
+pull.sh
+proofread.json
+.git
+tools
+__pycache__
