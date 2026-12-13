@@ -110,3 +110,7 @@ SPACE=your-user/my-talk ./pull.sh
 | `AGENTS.md`, `CLAUDE.md` | instructions for AI assistants |
 
 Fonts (Bricolage Grotesque, IBM Plex Sans and Mono, STIX Two) load from Google Fonts; edit mode on a Space loads `@huggingface/hub` from jsDelivr.
+
+## License
+
+MIT, see `LICENSE`.
