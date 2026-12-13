@@ -12,7 +12,7 @@ It can be published as a Hugging Face Space, where you (the owner) can still edi
 ## Quick start
 
 ```bash
-git clone https://github.com/<you>/talk-deck my-talk
+git clone https://github.com/cetiennec/talk-deck my-talk
 cd my-talk
 python3 serve.py --port 8780
 ```
